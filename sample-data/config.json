@@ -1,0 +1,23 @@
+{
+  "activeThemeId": "general",
+  "activeTransitionPresetId": "slow_drift",
+  "inputMode": "kinect_websocket",
+  "exhibitionMode": false,
+  "exhibitionFilterMode": "unrestricted",
+  "adminPreviewModerationFilter": "all",
+  "imageAssetsPath": "./images",
+  "photoPrism": { "baseUrl": "" },
+  "kinect": { "websocketUrl": "ws://127.0.0.1:8765/" },
+  "ai": {
+    "enabled": false,
+    "provider": "openai_compatible",
+    "baseUrl": "https://api.openai.com/v1",
+    "axisModel": "gpt-4o-mini",
+    "moderationModel": "gpt-4o-mini",
+    "maxImagesPerBatch": 12,
+    "requestTimeoutMs": 120000
+  },
+  "window": { "width": 1280, "height": 800, "fullscreen": false },
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z"
+}

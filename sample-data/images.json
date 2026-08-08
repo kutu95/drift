@@ -1,0 +1,4 @@
+[
+  {"id":"sample-01","title":"Sample Image 01","file":"sample-01.jpg","axisScores":{"still_action":0.2,"beautiful_confronting":0.4,"surface_submerged":0.1,"human_material":0.8},"tags":["starter"],"enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"},
+  {"id":"sample-02","title":"Sample Image 02","file":"sample-02.jpg","axisScores":{"still_action":0.8,"beautiful_confronting":0.7,"surface_submerged":0.6,"human_material":0.3},"tags":["starter"],"enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"}
+]

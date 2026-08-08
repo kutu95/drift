@@ -1,0 +1,3 @@
+[
+  {"id":"slow_drift","name":"Slow Drift","description":"Gentle transition behavior","crossfadeMs":1200,"inputSmoothing":0.2,"imageSelectionHysteresis":0.03,"snapStrength":0.1,"enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"}
+]

@@ -1,0 +1,6 @@
+[
+  {"id":"still_action","name":"Still <-> Action","minLabel":"Still","maxLabel":"Action","enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"},
+  {"id":"beautiful_confronting","name":"Beautiful <-> Confronting","minLabel":"Beautiful","maxLabel":"Confronting","enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"},
+  {"id":"surface_submerged","name":"Surface <-> Submerged","minLabel":"Surface","maxLabel":"Submerged","enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"},
+  {"id":"human_material","name":"Human <-> Material","minLabel":"Human","maxLabel":"Material","enabled":true,"createdAt":"2026-01-01T00:00:00.000Z","updatedAt":"2026-01-01T00:00:00.000Z"}
+]

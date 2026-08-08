@@ -1,0 +1,11 @@
+{
+  "MinX": -1.5,
+  "MaxX": 1.5,
+  "MinZ": 1.0,
+  "MaxZ": 4.0,
+  "InvertX": false,
+  "InvertY": false,
+  "SmoothingFactor": 0.15,
+  "WebSocketPort": 8765,
+  "TrackingJoint": "SpineMid"
+}
